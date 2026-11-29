@@ -1,3 +1,4 @@
+import Link from "next/link";
 import WeatherSearch from "./weather/WeatherSearch";
 
 export default function Home() {
@@ -6,10 +7,10 @@ export default function Home() {
       <div className="ambient ambient-one" />
       <div className="ambient ambient-two" />
       <header className="topbar">
-        <a className="brand" href="/" aria-label="Weather home">
+        <Link className="brand" href="/" aria-label="Weather home">
           <span className="brand-icon">☀</span>
           <span>Weather<span className="brand-light">ly</span></span>
-        </a>
+        </Link>
         <span className="topbar-label">CITY WEATHER</span>
       </header>
       <section className="hero">
