@@ -1,4 +1,4 @@
-import WeatherSearch from "@/components/WeatherSearch";
+import WeatherSearch from "./weather/WeatherSearch";
 
 export default function Home() {
   return (
